@@ -11,8 +11,9 @@ Using a set of two different services, the page will translate the queried text 
 In Angular, this is implemented using the $http method, which is a promise. A promise can be consumed when it is ready, and in this app that means navigating through the JSON response to pick out the relevant data (translation, title, etc.) As shown in the network inspector, we have two XHR requests; one for each of the API endpoints. An extra request comes in from the YouTube video thumbnail being shown. 
 # Design
 All good web apps need good user experience. To save time and maximize value, a bootstrap template was pulled in from the official bootstrap site. It was extensively modified to suit this app's needs. A orange on dark color scheme was chosen. Once the basic template was pulled in, a set of mock-ups were created. 
-![login](https://github.com/noah-dev/CS5551/blob/master/Lab%203/docs/mockup_login.png)
-![login](https://github.com/noah-dev/CS5551/blob/master/Lab%203/docs/mockup_mashup.png)
+![mockup_login](https://github.com/noah-dev/CS5551/blob/master/Lab%203/docs/mockup_login.PNG)
+![mockup_mashup](https://github.com/noah-dev/CS5551/blob/master/Lab%203/docs/mockup_mashup.PNG)
+
 Noteworthy UX features include:
 * When the user navigates to a different page, the navbar highlights the corresponding button. 
 * A scroll-window was added for the mashup to keep it concise.
